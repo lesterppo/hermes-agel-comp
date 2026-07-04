@@ -1,0 +1,7 @@
+name: agel-safety
+version: 1.0.0
+description: "AGEL-Comp safety layer — NTP-verified pre-execution blocking and MCS+ILP post-error learning for Hermes tools."
+author: "Peter (lesterppo) + Hermes Agent"
+hooks:
+  - pre_tool_call
+  - post_tool_call
